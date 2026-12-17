@@ -1,28 +1,34 @@
-            # tinky-winky
+# tinky-winky
 
-            Educational Windows input-capture lab from a cybersecurity learning path.
+Educational Windows keylogger lab (authorized research only)
 
-            > **Legal / ethics notice:** This project is for authorized learning on machines you own or have explicit written permission to test. Do **not** use it to monitor other people, deploy malware, or collect credentials without consent. Unauthorized use is illegal.
+**Author:** Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))  
+**Context:** 1337 / ALX / personal lab work
 
-            ## Overview
+## Overview
 
-            Educational Windows keylogger lab (authorized learning only)
+Learning project to understand how input hooks work on Windows and how defenders can think about detection. **For authorized lab / educational use only** — never deploy against systems you do not own or have written permission to test.
 
-            ## Repository layout
+## Highlights
 
-            - `LICENSE`
+- Educational focus on Windows input hooks
+- Useful context for defensive awareness
+- Not a production or offensive toolkit for unauthorized use
+
+## Repository layout
+
+- `LICENSE`
 - `README.md`
 
-            ## Purpose
+## Build / run
 
-            - Practice Windows internals and defensive awareness around keystroke logging
-            - Understand why endpoint protections and user education matter
-            - Document findings in a controlled lab — not a production or third-party environment
+See source and any local build notes in the repository.
 
-            ## Author
+## Notes
 
-            Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))
+- Prefer the subject PDF or local `Makefile` when instructions differ by folder.
+- Early commits may be student-era — this README is the current entry point.
 
-            ## License
+## License
 
-            Educational use only unless otherwise stated in the repository.
+Educational / portfolio use unless a `LICENSE` file is present.
